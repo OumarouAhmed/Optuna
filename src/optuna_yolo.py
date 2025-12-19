@@ -109,6 +109,7 @@ def main() -> None:
                 imgsz=imgsz,
                 project="runs/train",
                 name=exp_name,
+                plots=False,
             )
 
             # 3) Récupération des métriques Ultralytics

@@ -48,6 +48,7 @@ def main():
             imgsz=args.imgsz,
             project="runs/train",
             name=args.exp_name,
+            plots=False,
         )
 
         # On essaye d'extraire quelques métriques si disponibles
